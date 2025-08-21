@@ -1,79 +1,107 @@
-# JavaScript Project
+💳 Banker App
 
-A modern JavaScript project with Node.js setup.
+A modern, lightweight banking web application built with vanilla JavaScript (ES6 modules), HTML5, and CSS3.
+It simulates real-world banking features such as secure login, transfers, loans, account closure, and transaction sorting, all with a responsive, animated UI.
 
-## Project Structure
+🚀 Features
 
-```
-javascript-project/
-├── index.js          # Main JavaScript file
-├── package.json      # Project configuration
-└── README.md         # This file
-```
+User Authentication
 
-## Getting Started
+Login with username + PIN validation
+.
 
-### Prerequisites
+Auto logout after 2 minutes of inactivity
+.
 
-To run this project, you need to have Node.js installed on your system.
+Account Management
 
-#### Installing Node.js
+View balance, income, outcome, and interest summaries
+.
 
-1. Visit [nodejs.org](https://nodejs.org/)
-2. Download the LTS (Long Term Support) version
-3. Run the installer and follow the setup wizard
-4. Verify installation by opening a new terminal and running:
-   ```bash
-   node --version
-   npm --version
-   ```
+Transaction history with date formatting & currency localization
+.
 
-### Running the Project
+Sort transactions (toggle between sorted & original order)
+.
 
-Once Node.js is installed, you can run the project:
+Close account with confirmation
+.
 
-```bash
-# Navigate to the project directory
-cd javascript-project
+Transactions
 
-# Run the main file
-node index.js
+Transfer money between accounts with validation
+.
 
-# Or use npm script
-npm start
+Request loans if eligible (based on deposit history)
+.
 
-# For development with auto-restart
-npm run dev
-```
+UI/UX
 
-## Features
+Responsive design with mobile-friendly layout
+.
 
-- **Calculator Class**: A simple calculator with basic arithmetic operations
-- **Greeting Function**: A function that returns personalized greetings
-- **Modern JavaScript**: Uses ES6+ features like classes, template literals, and arrow functions
+Animations for smooth interactions (fade in, slide, pulse)
+.
 
-## Example Output
+Real-time logout timer and transaction count
+.
 
-When you run the project, you should see output similar to:
+Dark/light aware with modern styling.
 
-```
-Hello, JavaScript Project!
-Hello, Developer! Welcome to your JavaScript project.
-Calculator example:
-5 + 3 = 8
-10 - 4 = 6
-6 * 7 = 42
-15 / 3 = 5
-```
+🗂️ Project Structure
+├── index.html       # Main HTML file with app structure:contentReference[oaicite:11]{index=11}
+├── style.css        # Modern responsive styles:contentReference[oaicite:12]{index=12}
+├── config.js        # Global configuration constants:contentReference[oaicite:13]{index=13}
+├── model.js         # Handles state, business logic, and account operations:contentReference[oaicite:14]{index=14}
+├── view.js          # DOM manipulation, rendering UI, and event bindings:contentReference[oaicite:15]{index=15}
+├── controller.js    # App controller: connects model & view (MVC pattern):contentReference[oaicite:16]{index=16}
+├── logo.png         # App logo
+└── icon.png         # Favicon
 
-## Next Steps
+⚙️ Installation & Usage
 
-- Add more functionality to the Calculator class
-- Create additional modules
-- Add unit tests
-- Set up a build process
-- Add ESLint for code quality
+Clone this repository
 
-## License
+git clone https://github.com/yourusername/banker-app.git
+cd banker-app
 
-MIT 
+
+Open the app
+
+Simply open index.html in your browser (no build tools required).
+
+Or serve locally using:
+
+npx serve
+
+
+Login Credentials (Demo User)
+
+Username: fs
+PIN: 1111
+
+🏗️ Tech Stack
+
+Frontend: HTML5, CSS3, Vanilla JavaScript (Modules)
+
+Architecture: MVC (Model-View-Controller)
+
+Internationalization: Intl.NumberFormat for currency & date formatting
+.
+
+Styling: Modern responsive CSS with animations & gradients
+.
+
+📸 Screenshots
+
+Login Page
+
+Dashboard with Transactions
+
+Transfer & Loan Forms
+
+Responsive Mobile Layout
+
+📜 License
+
+This project is open-source and available under the MIT License.
