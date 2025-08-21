@@ -48,15 +48,6 @@ Real-time logout timer and transaction count
 
 Dark/light aware with modern styling.
 
-🗂️ Project Structure
-├── index.html       # Main HTML file with app structure:contentReference[oaicite:11]{index=11}
-├── style.css        # Modern responsive styles:contentReference[oaicite:12]{index=12}
-├── config.js        # Global configuration constants:contentReference[oaicite:13]{index=13}
-├── model.js         # Handles state, business logic, and account operations:contentReference[oaicite:14]{index=14}
-├── view.js          # DOM manipulation, rendering UI, and event bindings:contentReference[oaicite:15]{index=15}
-├── controller.js    # App controller: connects model & view (MVC pattern):contentReference[oaicite:16]{index=16}
-├── logo.png         # App logo
-└── icon.png         # Favicon
 
 ⚙️ Installation & Usage
 
